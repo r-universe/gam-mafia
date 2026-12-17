@@ -5,3 +5,6 @@
 [submodule "MRFtools"]
 	path = MRFtools
 	url = https://github.com/gam-mafia/MRFtools
+[submodule "inlaws"]
+	path = inlaws
+	url = https://github.com/gam-mafia/inlaws
